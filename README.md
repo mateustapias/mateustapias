@@ -1,6 +1,6 @@
 ## About me
 
-Software engineer and Physics graduant at Federal University of Minas Gerais (UFMG).
+Software engineer and Physics graduate at Federal University of Minas Gerais (UFMG).
 
 ## Skills
 
